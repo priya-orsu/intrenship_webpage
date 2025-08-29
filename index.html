@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Internships</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      margin-bottom: 40px;
+      color: #333;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .card h2 {
+      font-size: 1.4rem;
+      color: #2c3e50;
+      margin-bottom: 15px;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+
+    .card ul li {
+      margin-bottom: 8px;
+      padding-left: 100px;
+      position: relative;
+    }
+
+    .card ul li::before {
+      content: "✔";
+      color: #f39c21;
+      padding-left: 80px;
+      position: absolute;
+      left: 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: linear-gradient(45deg, #f36e21, #f39c21);
+      color: white;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(45deg, #d26319, #d48600);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>Internship WebPage</h1>
+
+  <div class="container">
+    <div class="card">
+      <h2>Web Development Internship</h2>
+      <ul>
+        <li>Duration: 1 month / 2 months</li>
+        <li>Location: Virtual</li>
+        <li>Stipend: -</li>
+        <li>Start date: 01/08/2023</li>
+      </ul>
+      <a href="https://example.com" class="btn">View Details</a>
+    </div>
+
+    <div class="card">
+      <h2>App Development Internship</h2>
+      <ul>
+        <li>Duration: 1 month / 2 months</li>
+        <li>Location: Virtual</li>
+        <li>Stipend: -</li>
+        <li>Start date: 01/08/2023</li>
+      </ul>
+      <a href="https://example.com" class="btn">View Details</a>
+    </div>
+
+    <div class="card">
+      <h2>Python Programming Internship</h2>
+      <ul>
+        <li>Duration: 1 month / 2 months</li>
+        <li>Location: Virtual</li>
+        <li>Stipend: -</li>
+        <li>Start date: 01/08/2023</li>
+      </ul>
+      <a href="https://example.com" class="btn">View Details</a>
+    </div>
+
+    <div class="card">
+      <h2>Java Programming Internship</h2>
+      <ul>
+        <li>Duration: 1 month / 2 months</li>
+        <li>Location: Virtual</li>
+        <li>Stipend: -</li>
+        <li>Start date: 01/08/2023</li>
+      </ul>
+      <a href="https://example.com" class="btn">View Details</a>
+    </div>
+  </div>
+</body>
+</html>
